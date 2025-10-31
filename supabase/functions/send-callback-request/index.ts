@@ -36,7 +36,7 @@ const handler = async (req: Request): Promise<Response> => {
 
     const emailResponse = await resend.emails.send({
       from: "Rapido Fixer <onboarding@resend.dev>",
-      to: [toEmail, "rexdevilla@gmail.com"],
+      to: [toEmail, "rexdevilla@gmail.com", "info@rapidofixer.com"],
       subject: `New Call Back Request: ${callbackData.service_category}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
